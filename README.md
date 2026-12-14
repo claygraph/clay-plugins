@@ -19,6 +19,10 @@ First-party, MIT-licensed native C++20 extensions bundled with Clay Graph. Every
 | `clay.tools.surface_placer` | `tools-surface-placer/` | `clay.tools.v1` | Official MIT interactive viewport tool raycasting scene geometry with surface-normal overlay and configurable placement options via clay.tools.v1. |
 | `clay.io.ascii_mesh` | `io-ascii-mesh/` | `clay.io.v1` | Official MIT custom mesh importer and exporter (.claymesh) registered cleanly through clay.io.v1. |
 | `clay.pipeline.qc_validator` | `pipeline-qc-validator/` | `clay.io.v1` | Official MIT studio pipeline extension providing PreExport QC validation hooks and studio:// asset URI resolution via clay.io.v1. |
+| `clay.sim.xpbd_cloth` | `sim-xpbd-cloth/` | `clay.sim_solver.v1` | Official MIT substepped XPBD distance-constraint cloth & soft-chain solver with analytical plane, sphere, and box collisions via clay.sim_solver.v1. |
+| `clay.texture.procedural_noise` | `texture-procedural-noise/` | `clay.texturing.v1` | Official MIT tileable FBM/Worley procedural texture generator, mesh normal baker, and contrast image filter via clay.texturing.v1. |
+| `clay.render.aov_post_example` | `render-aov-post-example/` | `clay.render.v1` | Official MIT AOV filmic exposure/vignette post-process pass and diagnostic batch/viewport render delegate example via clay.render.v1. |
+| `clay.livelink.osc_mocap` | `livelink-osc-mocap/` | `clay.jobs.v1`, `clay.rig_solver.v1` | Official MIT real-time Live-Link background pose streamer with safe main-thread handoff and rig solver evaluation via clay.jobs.v1 + clay.rig_solver.v1. |
 
 ## Building Standalone
 

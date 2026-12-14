@@ -24,6 +24,10 @@ jobs:
           - tools-surface-placer
           - io-ascii-mesh
           - pipeline-qc-validator
+          - sim-xpbd-cloth
+          - texture-procedural-noise
+          - render-aov-post-example
+          - livelink-osc-mocap
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4

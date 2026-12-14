@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "id": "clay.livelink.osc_mocap",
+  "version": "1.0.0",
+  "displayName": "OSC Live-Link Mocap Streamer",
+  "description": "Official MIT real-time Live-Link background pose streamer with safe main-thread handoff and rig solver evaluation via clay.jobs.v1 + clay.rig_solver.v1.",
+  "license": "MIT",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "hostAbi": {
+    "major": 1,
+    "minMinor": 10
+  },
+  "capabilities": [
+    "jobs.worker",
+    "rig.solver"
+  ],
+  "permissions": []
+}

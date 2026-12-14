@@ -1,4 +1,4 @@
-name: Build Official MIT Plugins
+name: Build Official Plugins
 
 on:
   push:
@@ -15,19 +15,9 @@ jobs:
         os: [ubuntu-latest, windows-latest, macos-latest]
         plugin:
           - deformer-twist
-          - mesh-subdivide-smooth
-          - rig-rbf-pose-driver
-          - retarget-ik-contact
-          - anim-spring-overlap
-          - anim-foot-lock
-          - ui-rig-picker
-          - tools-surface-placer
-          - io-ascii-mesh
-          - pipeline-qc-validator
-          - sim-xpbd-cloth
-          - texture-procedural-noise
-          - render-aov-post-example
-          - livelink-osc-mocap
+          - mesh-laplacian-smooth
+          - rig-behavior-library
+          - tools-camera-target
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4

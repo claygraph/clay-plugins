@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "id": "clay.rig.behavior_library",
+  "version": "1.0.0",
+  "displayName": "Rig Behavior Solver Library",
+  "description": "Native rigging and kinematics solver library providing Two-Bone IK, Limb IK, Dense Chain IK, Chain Dynamics, Pole Angle Chain, Spline IK, and Transform Chain Blend via clay.rig_solver.v1.",
+  "license": "MIT",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "hostAbi": {
+    "major": 1,
+    "minMinor": 2
+  },
+  "capabilities": [
+    "rig.solver"
+  ],
+  "permissions": []
+}

@@ -15,6 +15,10 @@ First-party, MIT-licensed native C++20 extensions bundled with Clay Graph. Every
 | `clay.retarget.ik_contact` | `retarget-ik-contact/` | `clay.retarget.v1` | Official MIT retarget post-solve modifier preventing ground penetration and compensating foot contact height via clay.retarget.v1. |
 | `clay.anim.spring_overlap` | `anim-spring-overlap/` | `clay.anim_modifier.v1` | Official MIT stateful second-order spring-damper inertial follow-through Animation Mixer modifier via clay.anim_modifier.v1. |
 | `clay.anim.foot_lock` | `anim-foot-lock/` | `clay.anim_modifier.v1` | Official MIT velocity-gated ground contact detection & foot-pinning Animation Mixer modifier via clay.anim_modifier.v1. |
+| `clay.rig.picker_ui` | `ui-rig-picker/` | `clay.ui.v1` | Official MIT dockable 2D canvas rig picker panel with clickable limb/spine controls, menu shortcut, and hot-reload state via clay.ui.v1. |
+| `clay.tools.surface_placer` | `tools-surface-placer/` | `clay.tools.v1` | Official MIT interactive viewport tool raycasting scene geometry with surface-normal overlay and configurable placement options via clay.tools.v1. |
+| `clay.io.ascii_mesh` | `io-ascii-mesh/` | `clay.io.v1` | Official MIT custom mesh importer and exporter (.claymesh) registered cleanly through clay.io.v1. |
+| `clay.pipeline.qc_validator` | `pipeline-qc-validator/` | `clay.io.v1` | Official MIT studio pipeline extension providing PreExport QC validation hooks and studio:// asset URI resolution via clay.io.v1. |
 
 ## Building Standalone
 

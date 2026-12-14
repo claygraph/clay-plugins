@@ -20,6 +20,10 @@ jobs:
           - retarget-ik-contact
           - anim-spring-overlap
           - anim-foot-lock
+          - ui-rig-picker
+          - tools-surface-placer
+          - io-ascii-mesh
+          - pipeline-qc-validator
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4

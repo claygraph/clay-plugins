@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "id": "clay.pipeline.qc_validator",
+  "version": "1.0.0",
+  "displayName": "Pipeline QC Validator & Studio URI Resolver",
+  "description": "Official MIT studio pipeline extension providing PreExport QC validation hooks and studio:// asset URI resolution via clay.io.v1.",
+  "license": "MIT",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "hostAbi": {
+    "major": 1,
+    "minMinor": 7
+  },
+  "capabilities": [
+    "io.uri_resolver",
+    "io.pipeline_hook"
+  ],
+  "permissions": [
+    "fs.read"
+  ]
+}

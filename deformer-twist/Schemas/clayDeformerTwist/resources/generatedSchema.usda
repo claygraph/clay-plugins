@@ -1,0 +1,29 @@
+#usda 1.0
+(
+    "Codeless USD applied API schema for Clay Graph official MIT Twist deformer."
+)
+
+class "ClayTwistAPI" (
+    customData = {
+        string userDocBrief = "Native twist deformation with an independently selectable vertex influence primvar."
+    }
+)
+{
+    float clay:twist:__INSTANCE_NAME__:angleRadians = 0 (
+        customData = {
+            string userDocBrief = "Twist angle in radians around the deformation axis."
+        }
+        displayName = "Angle"
+    )
+    bool clay:twist:__INSTANCE_NAME__:enabled = 1 (
+        customData = {
+            string userDocBrief = "Enable this twist operation."
+        }
+    )
+    string clay:twist:__INSTANCE_NAME__:weightPrimvar = "clay:twistWeight" (
+        customData = {
+            string userDocBrief = "Vertex float primvar controlling each point's twist influence."
+        }
+        displayName = "Weight Primvar"
+    )
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "id": "clay.mesh.subdivide_smooth",
+  "version": "1.0.0",
+  "displayName": "Subdivide & Smooth",
+  "description": "Official MIT procedural mesh operator performing midpoint quad subdivision and iterative Laplacian smoothing via clay.mesh_op.v1.",
+  "license": "MIT",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "hostAbi": { "major": 1, "minMinor": 1 },
+  "capabilities": ["mesh_op", "schema"],
+  "permissions": []
+}

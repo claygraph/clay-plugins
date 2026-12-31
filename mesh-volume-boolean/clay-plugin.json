@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "clay.volume_boolean",
+  "version": "1.0.0",
+  "displayName": "Volume Boolean",
+  "description": "Ordered signed-distance volume boolean mesh operator built on the Clay Graph Extension SDK.",
+  "license": "MIT",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "buildMode": "direct",
+  "hostAbi": {
+    "major": 1,
+    "minMinor": 0
+  },
+  "capabilities": [
+    "mesh_op",
+    "schema",
+    "commands",
+    "ui"
+  ],
+  "permissions": [
+    "scene.read",
+    "scene.write",
+    "ui.inspector"
+  ]
+}

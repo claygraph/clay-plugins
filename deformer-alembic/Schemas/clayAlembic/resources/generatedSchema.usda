@@ -1,0 +1,42 @@
+#usda 1.0
+(
+    "Codeless USD applied API schema for Clay Graph Alembic Cache deformer."
+)
+
+class "ClayAlembicCacheAPI" (
+    customData = {
+        string userDocBrief = "Playback policy for a mesh composed from linked Alembic data."
+    }
+)
+{
+    uniform asset clay:alembic:archive = @@ (
+        displayName = "Archive"
+    )
+    bool clay:alembic:enabled = 1
+    uniform double clay:alembic:end = 0 (
+        displayName = "Source End"
+    )
+    uniform token clay:alembic:interpolation = "Linear" (
+        allowedTokens = ["Linear", "Held"]
+        displayName = "Interpolation"
+    )
+    uniform string clay:alembic:meshPath = "" (
+        displayName = "Archive Mesh"
+    )
+    uniform double clay:alembic:offset = 0 (
+        displayName = "Time Offset"
+    )
+    uniform token clay:alembic:outsideRange = "Hold" (
+        allowedTokens = ["Hold", "Loop"]
+        displayName = "Outside Range"
+    )
+    uniform int clay:alembic:sampleCount = 0 (
+        displayName = "Samples"
+    )
+    uniform double clay:alembic:speed = 1 (
+        displayName = "Speed"
+    )
+    uniform double clay:alembic:start = 0 (
+        displayName = "Source Start"
+    )
+}

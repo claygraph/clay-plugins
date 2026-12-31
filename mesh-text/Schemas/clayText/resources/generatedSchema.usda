@@ -1,0 +1,72 @@
+#usda 1.0
+(
+    "Codeless USD applied API schema for Clay Graph 3D Text Generator."
+)
+
+class "ClayTextGeneratorAPI" (
+    customData = {
+        string userDocBrief = "Native shaped and extruded text generation."
+    }
+)
+{
+    token clay:text:__INSTANCE_NAME__:align = "Center" (
+        allowedTokens = ["Left", "Center", "Right"]
+        customData = {
+            string userDocBrief = "Horizontal text alignment."
+        }
+        displayName = "Align"
+    )
+    float clay:text:__INSTANCE_NAME__:curveTolerance = 0 (
+        customData = {
+            string userDocBrief = "Polyline tolerance for glyph curves."
+        }
+        displayName = "Curve Tolerance"
+    )
+    float clay:text:__INSTANCE_NAME__:depth = 0 (
+        customData = {
+            string userDocBrief = "Extrusion depth in stage units."
+        }
+        displayName = "Depth"
+    )
+    int clay:text:__INSTANCE_NAME__:depthDivisions = 1 (
+        customData = {
+            string userDocBrief = "Number of side-wall segments along the extrusion depth."
+        }
+        displayName = "Depth Divisions"
+    )
+    bool clay:text:__INSTANCE_NAME__:enabled = 1 (
+        customData = {
+            string userDocBrief = "Enable this text generator."
+        }
+    )
+    string clay:text:__INSTANCE_NAME__:fontPath = "" (
+        customData = {
+            string userDocBrief = "Font file or registered font asset name."
+        }
+        displayName = "Font"
+    )
+    float clay:text:__INSTANCE_NAME__:lineSpacing = 1 (
+        customData = {
+            string userDocBrief = "Multiplier for vertical spacing between lines."
+        }
+        displayName = "Line Spacing"
+    )
+    float clay:text:__INSTANCE_NAME__:size = 0 (
+        customData = {
+            string userDocBrief = "Overall text height in object-space stage units."
+        }
+        displayName = "Size"
+    )
+    string clay:text:__INSTANCE_NAME__:text = "Text" (
+        customData = {
+            string userDocBrief = "Text used to generate the mesh."
+        }
+        displayName = "Value"
+    )
+    float clay:text:__INSTANCE_NAME__:tracking = 0 (
+        customData = {
+            string userDocBrief = "Additional spacing between glyphs in stage units."
+        }
+        displayName = "Tracking"
+    )
+}

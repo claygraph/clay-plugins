@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "clay.surface_modeling",
+  "version": "1.0.0",
+  "displayName": "Surface Modeling",
+  "description": "Curve-driven surface modeling commands, contextual curve actions, and live-preview viewport tools for Revolve, Loft, Sweep, Extrude Curve, and Patch.",
+  "license": "MIT",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "buildMode": "direct",
+  "hostAbi": {
+    "major": 1,
+    "minMinor": 0
+  },
+  "capabilities": [
+    "commands",
+    "tools",
+    "ui"
+  ],
+  "permissions": [
+    "scene.read",
+    "scene.write",
+    "tools.register",
+    "ui.actions"
+  ]
+}

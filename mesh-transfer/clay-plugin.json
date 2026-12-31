@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "clay.transfer",
+  "version": "1.0.0",
+  "displayName": "Mesh Transfer",
+  "description": "Non-rigid landmark correspondence and vertex, normal, primvar, and texture transfer between polygon meshes.",
+  "license": "MIT",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "buildMode": "cmake",
+  "hostAbi": {
+    "major": 1,
+    "minMinor": 0
+  },
+  "capabilities": [
+    "prim",
+    "commands",
+    "tools",
+    "ui",
+    "overlay"
+  ],
+  "permissions": [
+    "scene.read",
+    "scene.write",
+    "tools.register",
+    "ui.actions",
+    "ui.inspector"
+  ]
+}

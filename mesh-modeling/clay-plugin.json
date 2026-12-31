@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "clay.mesh_modeling",
+  "version": "1.0.0",
+  "displayName": "Mesh Modeling",
+  "description": "Polygon modeling commands, interactive viewport tools, contextual mesh actions, and authoring modals for extrude, bevel, cut, fill, bridge, shaping, cleanup, and normal workflows.",
+  "license": "MIT",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "hostAbi": {
+    "major": 1,
+    "minMinor": 0
+  },
+  "capabilities": [
+    "commands",
+    "tools",
+    "ui"
+  ],
+  "permissions": [
+    "scene.read",
+    "scene.write",
+    "tools.register",
+    "ui.actions",
+    "ui.modals"
+  ]
+}

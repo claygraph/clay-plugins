@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "clay.sculpting",
+  "version": "1.0.0",
+  "displayName": "Sculpting Tools",
+  "description": "Interactive viewport sculpting and surface-dragging brush tools with exact geodesic falloff, tangent-surface sliding, and Laplacian relaxation.",
+  "license": "MIT",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "buildMode": "cmake",
+  "hostAbi": {
+    "major": 1,
+    "minMinor": 0
+  },
+  "capabilities": [
+    "tools",
+    "overlay"
+  ],
+  "permissions": [
+    "scene.read",
+    "scene.write",
+    "tools.register"
+  ]
+}

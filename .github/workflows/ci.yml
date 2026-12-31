@@ -1,0 +1,50 @@
+name: Build All 21 Official Plugins
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-official:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        plugin:
+          - anim-modifiers
+          - deformer-alembic
+          - deformer-blendshape
+          - deformer-skin
+          - deformer-twist
+          - io-mesh-formats
+          - mesh-curves
+          - mesh-laplacian-smooth
+          - mesh-modeling
+          - mesh-operators
+          - mesh-retopo
+          - mesh-surface-modeling
+          - mesh-text
+          - mesh-transfer
+          - mesh-volume-boolean
+          - retarget-modifiers
+          - rig-behavior-library
+          - tools-camera-target
+          - tools-primitives
+          - tools-sculpting
+          - tools-selection-tools
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: claygraph/actions/build-plugin@main
+        with:
+          plugin-dir: ${{ matrix.plugin }}
+          sdk-ref: main
+
+      - uses: claygraph/actions/validate-plugin@main
+        with:
+          plugin-dir: ${{ matrix.plugin }}
+          allow-official: "true"

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "clay.selection_tools",
+  "version": "1.0.0",
+  "displayName": "Selection Tools",
+  "description": "Viewport selection tools (Select, Lasso, Brush Select), selection commands, and component selection actions.",
+  "license": "MIT",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "buildMode": "direct",
+  "hostAbi": {
+    "major": 1,
+    "minMinor": 0
+  },
+  "capabilities": [
+    "commands",
+    "tools",
+    "ui",
+    "overlay"
+  ],
+  "permissions": [
+    "scene.read",
+    "scene.write",
+    "tools.register",
+    "ui.actions",
+    "overlay.register"
+  ]
+}

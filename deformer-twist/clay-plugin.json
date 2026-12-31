@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "clay.deformer.twist",
+  "version": "1.0.0",
+  "displayName": "Twist Deformer",
+  "description": "GPU-accelerated twist deformer built on the Clay Graph Extension SDK.",
+  "license": "MIT",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "buildMode": "direct",
+  "hostAbi": {
+    "major": 1,
+    "minMinor": 0
+  },
+  "capabilities": [
+    "deformer",
+    "schema"
+  ],
+  "permissions": [
+    "gpu.compute",
+    "scene.write"
+  ]
+}

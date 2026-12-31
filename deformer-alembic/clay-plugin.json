@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "clay.deformer.alembic",
+  "version": "1.0.0",
+  "displayName": "Alembic Cache Deformer",
+  "description": "GPU-accelerated Alembic cache deformer with streaming sample playback built on the Clay Graph Extension SDK.",
+  "license": "MIT",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "buildMode": "direct",
+  "hostAbi": {
+    "major": 1,
+    "minMinor": 0
+  },
+  "capabilities": [
+    "deformer",
+    "schema"
+  ],
+  "permissions": [
+    "gpu.compute",
+    "scene.read"
+  ]
+}

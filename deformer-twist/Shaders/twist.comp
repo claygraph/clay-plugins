@@ -1,0 +1,89 @@
+#version 460
+#extension GL_EXT_scalar_block_layout : require
+#extension GL_GOOGLE_include_directive : require
+
+#include "clay_deformation_common.glsl"
+#include "twist.core.glsl"
+
+layout(local_size_x = 64) in;
+
+layout(scalar, set = 0, binding = 0) readonly buffer InputPoints {
+    vec4 inputPoints[];
+};
+
+layout(scalar, set = 0, binding = 1) readonly buffer RestPoints {
+    vec4 restPoints[];
+};
+
+layout(scalar, set = 0, binding = 2) readonly buffer Topology {
+    uint topology[];
+};
+
+layout(scalar, set = 0, binding = 3) readonly buffer InputNormals {
+    vec4 inputNormals[];
+};
+
+layout(scalar, set = 0, binding = 4) readonly buffer InputTangentFrames {
+    vec4 inputTangentFrames[];
+};
+
+layout(scalar, set = 0, binding = 5) readonly buffer TwistWeights {
+    float twistWeights[];
+};
+
+layout(scalar, set = 0, binding = 6) readonly buffer AxisTransform {
+    mat4 axisTransform;
+};
+
+layout(scalar, set = 0, binding = 7) readonly buffer TwistParameters {
+    float angleRadians;
+};
+
+layout(scalar, set = 0, binding = 8) writeonly buffer OutputPoints {
+    vec4 outputPoints[];
+};
+
+layout(scalar, set = 0, binding = 9) writeonly buffer OutputNormals {
+    vec4 outputNormals[];
+};
+
+layout(scalar, set = 0, binding = 10) writeonly buffer OutputTangentFrames {
+    vec4 outputTangentFrames[];
+};
+
+layout(push_constant, scalar) uniform TwistPushConstants {
+    uint vertexCount;
+    uint faceVaryingCount;
+} pc;
+
+void main() {
+    uint index = gl_GlobalInvocationID.x;
+    if (index < pc.vertexCount) {
+        outputPoints[index] =
+            clayPoint(clayTwistEvaluate(inputPoints[index].xyz,
+                                        twistWeights[index],
+                                        angleRadians,
+                                        axisTransform));
+    }
+
+    if (index < pc.faceVaryingCount) {
+        uint sourceVertex = topology[index];
+        vec3 inputPoint = inputPoints[sourceVertex].xyz;
+        float weight = twistWeights[sourceVertex];
+        mat3 jacobian = clayTwistJacobian(inputPoint,
+                                          weight,
+                                          angleRadians,
+                                          axisTransform);
+        mat3 normalTransform = transpose(inverse(jacobian));
+        vec3 normal = clayTwistTransformNormalWithNormalTransform(
+            normalTransform,
+            inputNormals[index].xyz);
+        outputNormals[index] = clayNormal(normal);
+        outputTangentFrames[index] =
+            clayTwistTransformTangentFrameWithTransforms(
+                jacobian,
+                normalTransform,
+                inputNormals[index].xyz,
+                inputTangentFrames[index]);
+    }
+}

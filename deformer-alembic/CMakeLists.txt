@@ -12,6 +12,4 @@ clay_add_extension(clay_deformer_alembic
     INCLUDE_DIRECTORIES "${CMAKE_CURRENT_SOURCE_DIR}/Native/src"
     SOURCES
         Native/src/AlembicDeformerExtension.cpp
-    SHADERS
-        Shaders/alembic.comp
 )

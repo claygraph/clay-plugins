@@ -13,6 +13,4 @@ clay_add_extension(clay_deformer_blendshape
     SOURCES
         Native/src/BlendshapeBounds.cpp
         Native/src/BlendshapeExtension.cpp
-    SHADERS
-        Shaders/blendshape.comp
 )

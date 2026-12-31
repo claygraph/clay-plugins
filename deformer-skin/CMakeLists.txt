@@ -13,6 +13,4 @@ clay_add_extension(clay_deformer_skin
     SOURCES
         Native/src/SkinBounds.cpp
         Native/src/SkinExtension.cpp
-    SHADERS
-        Shaders/skin_lbs.comp
 )
